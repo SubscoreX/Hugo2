@@ -1,0 +1,47 @@
+{
+  "name": "CvDocument",
+  "type": "object",
+  "properties": {
+    "file_name": {
+      "type": "string",
+      "description": "Nome do ficheiro PDF mostrado ao visitante autenticado"
+    },
+    "file_uri": {
+      "type": "string",
+      "description": "URI do PDF em armazenamento privado (nunca exposto ao p\u00fablico)"
+    },
+    "label": {
+      "type": "string",
+      "description": "Etiqueta interna da vers\u00e3o, por exemplo v2026.12"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Notas internas sobre esta vers\u00e3o do curr\u00edculo"
+    }
+  },
+  "required": [
+    "file_uri"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
